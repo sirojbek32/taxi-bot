@@ -1,0 +1,5 @@
+.env
+*.db
+taxitop.db
+__pycache__/
+*.pyc
